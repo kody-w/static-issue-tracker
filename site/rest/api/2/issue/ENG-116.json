@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Sam Patel"
+    },
+    "created": "2026-05-29T07:08:00.000+0000",
+    "description": "The feedback pipeline leaves sentiment as an enrichment seam. Import quarterly NPS exports so synthesized themes carry a sentiment score alongside volume.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "feedback-theme",
+      "analytics"
+    ],
+    "priority": {
+      "name": "Low"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Wire NPS import into the feedback synthesizer sentiment seam",
+    "updated": "2026-05-30T07:08:00.000+0000"
+  },
+  "id": "dfb6b0b7-ae76-5642-947b-b47d284ed12b",
+  "key": "ENG-116",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-116"
+}

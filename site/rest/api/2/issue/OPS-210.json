@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jordan Lee"
+    },
+    "created": "2026-06-17T23:44:00.000+0000",
+    "description": "Service managers want first-response time next to resolution time on the desk dashboard, split by priority band.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "dashboard"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Service desk dashboard: add first-response-time widget",
+    "updated": "2026-06-21T23:44:00.000+0000"
+  },
+  "id": "36d984b1-ec4d-5dd0-b56a-78aaa172921e",
+  "key": "OPS-210",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-210"
+}

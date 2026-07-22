@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Riley Chen"
+    },
+    "created": "2026-05-19T00:43:00.000+0000",
+    "description": "The quote approval end-to-end spec waits on a fixed 5-second timeout and fails intermittently on loaded runners. Replace the sleep with an explicit readiness poll.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "ci",
+      "flaky-test"
+    ],
+    "priority": {
+      "name": "Low"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Jordan Lee"
+    },
+    "status": {
+      "name": "Done"
+    },
+    "summary": "Flaky end-to-end test: quote approval spec times out on slow runners",
+    "updated": "2026-05-29T00:43:00.000+0000"
+  },
+  "id": "a33ac4a4-adee-5af4-b5ce-e3f49379389a",
+  "key": "ENG-111",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-111"
+}

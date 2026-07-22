@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Alex Kim"
+    },
+    "created": "2026-04-29T09:00:00.000+0000",
+    "description": "Summit Trail Software asked for a renewal quote ahead of expiration (service case CAS-260134 in the Aster Lane service desk), but the licensing service rejects quote generation while the current term is still active. Renewal quotes must be allowed during the final 90 days of a term.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "licensing",
+      "cross-ref-cas-260134"
+    ],
+    "priority": {
+      "name": "Highest"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Taylor Brooks"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "License renewal flow cannot generate a quote before expiration",
+    "updated": "2026-05-03T09:00:00.000+0000"
+  },
+  "id": "f4a34036-c072-572a-bdd1-9be30c59c811",
+  "key": "ENG-101",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-101"
+}

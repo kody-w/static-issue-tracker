@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Casey Rivera"
+    },
+    "created": "2026-05-31T04:54:00.000+0000",
+    "description": "During Lakeview University open enrollment the benefits portal session pool hit its cap and sign-ins failed (ITSM incident INC0010001). Raised the pool size and added autoscaling; monitoring through the next enrollment window.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "benefits-portal",
+      "cross-ref-inc0010001"
+    ],
+    "priority": {
+      "name": "Highest"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "Done"
+    },
+    "summary": "Benefits portal session pool exhausted during open enrollment",
+    "updated": "2026-06-10T05:54:00.000+0000"
+  },
+  "id": "e81df01c-4063-5213-bf20-e806caad5351",
+  "key": "OPS-201",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-201"
+}

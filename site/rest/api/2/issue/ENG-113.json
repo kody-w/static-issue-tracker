@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Casey Rivera"
+    },
+    "created": "2026-05-23T05:29:00.000+0000",
+    "description": "A steady stream of low-severity Request-type cases asks for a dark theme in the customer portal. Batching under the portal refresh epic.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "feedback-theme",
+      "ui"
+    ],
+    "priority": {
+      "name": "Low"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Sam Patel"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Feedback theme: dark mode requested for the customer portal",
+    "updated": "2026-05-24T07:29:00.000+0000"
+  },
+  "id": "336b29ac-ea94-51d1-89d9-89ff301ed230",
+  "key": "ENG-113",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-113"
+}

@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Cameron Wells"
+    },
+    "created": "2026-05-25T02:22:00.000+0000",
+    "description": "Upgrading from the 1.x on-premise agent to the current release leaves proxy and certificate settings behind, so upgraded agents cannot reach the service until reconfigured by hand.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "upgrade"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Upgrade path from legacy agent 1.x skips configuration migration",
+    "updated": "2026-05-29T05:22:00.000+0000"
+  },
+  "id": "65164e22-d665-5a53-95e1-328864fc8a8c",
+  "key": "ENG-114",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-114"
+}

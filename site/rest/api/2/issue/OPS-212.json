@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Drew Morgan"
+    },
+    "created": "2026-06-22T04:30:00.000+0000",
+    "description": "Twelve ad-hoc cron entries across three hosts have no ownership or alerting. Move them to the shared scheduler with owners and failure alerts.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "scheduler",
+      "tech-debt"
+    ],
+    "priority": {
+      "name": "Low"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Cameron Wells"
+    },
+    "status": {
+      "name": "In Review"
+    },
+    "summary": "Consolidate cron jobs onto the shared scheduler",
+    "updated": "2026-06-29T06:30:00.000+0000"
+  },
+  "id": "251a9c2e-c764-5de9-95c3-01ffa16dc91c",
+  "key": "OPS-212",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-212"
+}

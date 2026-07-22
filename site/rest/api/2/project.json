@@ -1,0 +1,26 @@
+[
+  {
+    "description": "Product engineering backlog for Summit Trail Software - licensing, onboarding, and customer feedback follow-ups.",
+    "id": "24f022f6-0017-5331-b5eb-ef30f4b8a86a",
+    "issueCount": 16,
+    "key": "ENG",
+    "lead": {
+      "displayName": "Alex Kim"
+    },
+    "name": "Summit Trail Product Engineering",
+    "projectTypeKey": "software",
+    "self": "https://issues.asterlane.example/rest/api/2/project/ENG"
+  },
+  {
+    "description": "Internal tooling and platform work for Aster Lane Office Systems - service portals, telemetry pipelines, and back-office jobs.",
+    "id": "a8f390e7-d927-5b84-9b4c-6a01f1ed3cd3",
+    "issueCount": 12,
+    "key": "OPS",
+    "lead": {
+      "displayName": "Morgan Ellis"
+    },
+    "name": "Aster Lane Internal Tooling",
+    "projectTypeKey": "software",
+    "self": "https://issues.asterlane.example/rest/api/2/project/OPS"
+  }
+]

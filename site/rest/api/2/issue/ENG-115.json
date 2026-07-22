@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jamie Ortiz"
+    },
+    "created": "2026-05-26T23:15:00.000+0000",
+    "description": "Customers pairing the product with managed office print fleets follow an outdated help article and stall at device discovery. Ship an in-product connection guide with live discovery status.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "docs",
+      "integrations"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Alex Kim"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "In-product guide for connecting networked print devices",
+    "updated": "2026-05-28T03:15:00.000+0000"
+  },
+  "id": "831e87a1-bccd-5356-83e8-fc7b9b4c68c5",
+  "key": "ENG-115",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-115"
+}

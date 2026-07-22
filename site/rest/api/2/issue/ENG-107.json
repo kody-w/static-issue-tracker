@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Cameron Wells"
+    },
+    "created": "2026-05-11T01:18:00.000+0000",
+    "description": "When a trial converts to a paid plan, sample projects created during the trial are archived instead of migrated, and admins re-enter configuration by hand. Onboarding friction flagged by three accounts this quarter.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "onboarding",
+      "conversion"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Sam Patel"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Trial workspace data does not carry over at conversion",
+    "updated": "2026-05-15T02:18:00.000+0000"
+  },
+  "id": "5b43c79a-508b-52aa-bb03-3961446d9cc4",
+  "key": "ENG-107",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-107"
+}

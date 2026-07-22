@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Riley Chen"
+    },
+    "created": "2026-05-09T04:25:00.000+0000",
+    "description": "New tenants with SSO enforced never reach step 3 of the first-run wizard: the embedded auth frame is blocked and the wizard shows a permanent spinner. Detect the blocked frame and fall back to a full-page redirect.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "onboarding",
+      "sso"
+    ],
+    "priority": {
+      "name": "Highest"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Jordan Lee"
+    },
+    "status": {
+      "name": "In Review"
+    },
+    "summary": "First-run setup wizard stalls when single sign-on is enforced",
+    "updated": "2026-05-16T04:25:00.000+0000"
+  },
+  "id": "5fea5f43-fad7-57eb-8599-cbff076b620d",
+  "key": "ENG-106",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-106"
+}

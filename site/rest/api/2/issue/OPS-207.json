@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Drew Morgan"
+    },
+    "created": "2026-06-12T08:12:00.000+0000",
+    "description": "Move the runner fleet to the current base image and retire the pinned toolchain workarounds.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "ci"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Riley Chen"
+    },
+    "status": {
+      "name": "Done"
+    },
+    "summary": "Upgrade CI runners to the new base image",
+    "updated": "2026-06-22T10:12:00.000+0000"
+  },
+  "id": "a5ee588f-3bfd-535e-91fc-9ba7ddac3181",
+  "key": "OPS-207",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-207"
+}

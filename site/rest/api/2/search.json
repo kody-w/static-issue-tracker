@@ -1,0 +1,925 @@
+{
+  "issues": [
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Alex Kim"
+        },
+        "created": "2026-04-29T09:00:00.000+0000",
+        "description": "Summit Trail Software asked for a renewal quote ahead of expiration (service case CAS-260134 in the Aster Lane service desk), but the licensing service rejects quote generation while the current term is still active. Renewal quotes must be allowed during the final 90 days of a term.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "licensing",
+          "cross-ref-cas-260134"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Taylor Brooks"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "License renewal flow cannot generate a quote before expiration",
+        "updated": "2026-05-03T09:00:00.000+0000"
+      },
+      "id": "f4a34036-c072-572a-bdd1-9be30c59c811",
+      "key": "ENG-101",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-101"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-05-01T05:53:00.000+0000",
+        "description": "Product feedback synthesis over recent service cases surfaces a recurring theme: the installation guide lists network configuration after device registration, so first-time installers register against the wrong network. Reorder the guide and add an in-product checklist.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "feedback-theme",
+          "docs"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Casey Rivera"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Setup guide step ordering confuses first-time installers",
+        "updated": "2026-05-02T06:53:00.000+0000"
+      },
+      "id": "3ed7b177-0371-5fbd-91e6-0ee4dcaf8055",
+      "key": "ENG-102",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-102"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-05-03T02:46:00.000+0000",
+        "description": "The feedback synthesizer groups a cluster of Request-type cases asking for proactive email updates while a ticket is open. Add an opt-in progress digest to the customer portal notification settings.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "feedback-theme",
+          "notifications"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Feedback theme: emailed progress updates on open tickets",
+        "updated": "2026-05-07T04:46:00.000+0000"
+      },
+      "id": "b423cb53-c087-5d72-b174-c21562c2338d",
+      "key": "ENG-103",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-103"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Patel"
+        },
+        "created": "2026-05-04T23:39:00.000+0000",
+        "description": "Multiple accounts request a one-click export of their full service case history to CSV. Surfaced as a top Request-type theme in the quarterly feedback synthesis.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "feature-request",
+          "export"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Alex Kim"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Feature request: bulk export of service case history",
+        "updated": "2026-05-06T02:39:00.000+0000"
+      },
+      "id": "8f7e7b6c-6ffe-58dc-a955-072d3d4b4d19",
+      "key": "ENG-104",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-104"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-05-07T07:32:00.000+0000",
+        "description": "Feedback synthesis shows Question-type case volume roughly doubles in the week after each release. Ship in-app release notes and a what-changed banner to cut repeat questions.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "feedback-theme",
+          "release-notes"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Question-type cases spike after each release",
+        "updated": "2026-05-11T11:32:00.000+0000"
+      },
+      "id": "bf7a69dd-4b68-5c3d-a5d8-011c6c5edb19",
+      "key": "ENG-105",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-105"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-05-09T04:25:00.000+0000",
+        "description": "New tenants with SSO enforced never reach step 3 of the first-run wizard: the embedded auth frame is blocked and the wizard shows a permanent spinner. Detect the blocked frame and fall back to a full-page redirect.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "onboarding",
+          "sso"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "First-run setup wizard stalls when single sign-on is enforced",
+        "updated": "2026-05-16T04:25:00.000+0000"
+      },
+      "id": "5fea5f43-fad7-57eb-8599-cbff076b620d",
+      "key": "ENG-106",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-106"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Cameron Wells"
+        },
+        "created": "2026-05-11T01:18:00.000+0000",
+        "description": "When a trial converts to a paid plan, sample projects created during the trial are archived instead of migrated, and admins re-enter configuration by hand. Onboarding friction flagged by three accounts this quarter.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "onboarding",
+          "conversion"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Sam Patel"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Trial workspace data does not carry over at conversion",
+        "updated": "2026-05-15T02:18:00.000+0000"
+      },
+      "id": "5b43c79a-508b-52aa-bb03-3961446d9cc4",
+      "key": "ENG-107",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-107"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jamie Ortiz"
+        },
+        "created": "2026-05-12T22:11:00.000+0000",
+        "description": "The onboarding checklist cannot complete while the background-check step is pending (service case CAS-260135). Allow the remaining steps to proceed in parallel and mark the checklist blocked-partial instead of frozen.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "onboarding",
+          "cross-ref-cas-260135"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Taylor Brooks"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Contractor onboarding checklist blocked on background-check integration",
+        "updated": "2026-05-14T00:11:00.000+0000"
+      },
+      "id": "4fe932de-9011-5347-93af-037601f05fb9",
+      "key": "ENG-108",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-108"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Alex Kim"
+        },
+        "created": "2026-05-15T06:57:00.000+0000",
+        "description": "Renewal reminders render a blank signature block when the account has no default owner, so customers do not know whom to contact about their renewal. Related to the renewal-quote work in this epic.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "licensing",
+          "email"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Taylor Brooks"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Renewal reminder emails omit the account executive contact",
+        "updated": "2026-05-25T09:57:00.000+0000"
+      },
+      "id": "5d3947d2-aade-55fb-a65f-127e73f41b6b",
+      "key": "ENG-109",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-109"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Patel"
+        },
+        "created": "2026-05-17T03:50:00.000+0000",
+        "description": "Admins ask how close they are to their seat limit before renewal conversations. Show active seats against the licensed total with a 90-day trend.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "licensing",
+          "dashboard"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Alex Kim"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Add license usage meter to the admin dashboard",
+        "updated": "2026-05-18T07:50:00.000+0000"
+      },
+      "id": "c94dc46c-b0fb-55af-bd0e-5cd394a1f275",
+      "key": "ENG-110",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-110"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-05-19T00:43:00.000+0000",
+        "description": "The quote approval end-to-end spec waits on a fixed 5-second timeout and fails intermittently on loaded runners. Replace the sleep with an explicit readiness poll.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "ci",
+          "flaky-test"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Flaky end-to-end test: quote approval spec times out on slow runners",
+        "updated": "2026-05-29T00:43:00.000+0000"
+      },
+      "id": "a33ac4a4-adee-5af4-b5ce-e3f49379389a",
+      "key": "ENG-111",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-111"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-05-21T08:36:00.000+0000",
+        "description": "Integrators hit undocumented rate limits and retry aggressively, making throttling worse. Publish the limits, the retry-after contract, and a backoff example.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "docs",
+          "api"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Casey Rivera"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Document public API rate limits and retry guidance",
+        "updated": "2026-05-28T09:36:00.000+0000"
+      },
+      "id": "8c66c93d-ffa8-5dc2-86cd-b338dada9068",
+      "key": "ENG-112",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-112"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-05-23T05:29:00.000+0000",
+        "description": "A steady stream of low-severity Request-type cases asks for a dark theme in the customer portal. Batching under the portal refresh epic.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "feedback-theme",
+          "ui"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Sam Patel"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Feedback theme: dark mode requested for the customer portal",
+        "updated": "2026-05-24T07:29:00.000+0000"
+      },
+      "id": "336b29ac-ea94-51d1-89d9-89ff301ed230",
+      "key": "ENG-113",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-113"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Cameron Wells"
+        },
+        "created": "2026-05-25T02:22:00.000+0000",
+        "description": "Upgrading from the 1.x on-premise agent to the current release leaves proxy and certificate settings behind, so upgraded agents cannot reach the service until reconfigured by hand.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "upgrade"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Upgrade path from legacy agent 1.x skips configuration migration",
+        "updated": "2026-05-29T05:22:00.000+0000"
+      },
+      "id": "65164e22-d665-5a53-95e1-328864fc8a8c",
+      "key": "ENG-114",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-114"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jamie Ortiz"
+        },
+        "created": "2026-05-26T23:15:00.000+0000",
+        "description": "Customers pairing the product with managed office print fleets follow an outdated help article and stall at device discovery. Ship an in-product connection guide with live discovery status.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "docs",
+          "integrations"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Alex Kim"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "In-product guide for connecting networked print devices",
+        "updated": "2026-05-28T03:15:00.000+0000"
+      },
+      "id": "831e87a1-bccd-5356-83e8-fc7b9b4c68c5",
+      "key": "ENG-115",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-115"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Patel"
+        },
+        "created": "2026-05-29T07:08:00.000+0000",
+        "description": "The feedback pipeline leaves sentiment as an enrichment seam. Import quarterly NPS exports so synthesized themes carry a sentiment score alongside volume.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "feedback-theme",
+          "analytics"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "ENG"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Wire NPS import into the feedback synthesizer sentiment seam",
+        "updated": "2026-05-30T07:08:00.000+0000"
+      },
+      "id": "dfb6b0b7-ae76-5642-947b-b47d284ed12b",
+      "key": "ENG-116",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-116"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-05-31T04:54:00.000+0000",
+        "description": "During Lakeview University open enrollment the benefits portal session pool hit its cap and sign-ins failed (ITSM incident INC0010001). Raised the pool size and added autoscaling; monitoring through the next enrollment window.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "benefits-portal",
+          "cross-ref-inc0010001"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Benefits portal session pool exhausted during open enrollment",
+        "updated": "2026-06-10T05:54:00.000+0000"
+      },
+      "id": "e81df01c-4063-5213-bf20-e806caad5351",
+      "key": "OPS-201",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-201"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-06-02T01:47:00.000+0000",
+        "description": "Benefits portal password reset emails were delayed up to four hours because transactional mail shared a queue with the nightly digest batch (ITSM incident INC0010027). Split resets onto a priority queue.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "benefits-portal",
+          "cross-ref-inc0010027",
+          "email"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Password reset emails queue behind the nightly digest job",
+        "updated": "2026-06-09T03:47:00.000+0000"
+      },
+      "id": "0bfcec71-ee26-56a5-85b5-4a056d4e741d",
+      "key": "OPS-202",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-202"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-06-03T22:40:00.000+0000",
+        "description": "The customer telemetry export intermittently drops high-severity fault frames when the buffer fills - a substation feeder fault for Prairie Wind Energy Cooperative surfaced late in service case CAS-260128. Make the export loss-less for fault-class events.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "telemetry",
+          "cross-ref-cas-260128"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Cameron Wells"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Telemetry export pipeline drops fault events under back-pressure",
+        "updated": "2026-06-08T01:40:00.000+0000"
+      },
+      "id": "98b11062-32a8-52be-8951-e3cee764f84b",
+      "key": "OPS-203",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-203"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-06T06:33:00.000+0000",
+        "description": "Correlated sensor alerts are not grouped, so a single site-wide event pages on-call dozens of times. Add a correlation window keyed on site and fault class.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "alerting",
+          "on-call"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Riley Chen"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Alert deduplication floods on-call during storm events",
+        "updated": "2026-06-10T10:33:00.000+0000"
+      },
+      "id": "4755a795-6988-5666-b3af-fde74f9336d5",
+      "key": "OPS-204",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-204"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Cameron Wells"
+        },
+        "created": "2026-06-08T03:26:00.000+0000",
+        "description": "The internal VPN certificate bundle expires in September. Rotate issuing and leaf certificates and verify every field laptop profile picks up the new chain.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "security",
+          "vpn"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Rotate internal VPN certificates before September expiry",
+        "updated": "2026-06-09T03:26:00.000+0000"
+      },
+      "id": "0b426403-802a-5fa0-8344-19ca9abf71ea",
+      "key": "OPS-205",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-205"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-06-10T00:19:00.000+0000",
+        "description": "The verification job treats a connection timeout as skip instead of failure, so the asset database has not been verified for three weeks. Fail loudly and page the owner.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "backup",
+          "data-integrity"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Nightly backup verification job silently skips the asset database",
+        "updated": "2026-06-17T01:19:00.000+0000"
+      },
+      "id": "cee4c8ba-6394-5283-82ff-b961cf712541",
+      "key": "OPS-206",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-206"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-12T08:12:00.000+0000",
+        "description": "Move the runner fleet to the current base image and retire the pinned toolchain workarounds.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "ci"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Riley Chen"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Upgrade CI runners to the new base image",
+        "updated": "2026-06-22T10:12:00.000+0000"
+      },
+      "id": "a5ee588f-3bfd-535e-91fc-9ba7ddac3181",
+      "key": "OPS-207",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-207"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jamie Ortiz"
+        },
+        "created": "2026-06-14T05:58:00.000+0000",
+        "description": "When a device is replaced under warranty the sync job keeps both the retired and the replacement asset active, inflating fleet counts on the service dashboard.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "asset-sync"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Field asset sync job double-counts replaced devices",
+        "updated": "2026-06-18T08:58:00.000+0000"
+      },
+      "id": "690726aa-ea7b-5438-829b-c9a972f18c18",
+      "key": "OPS-208",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-208"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-06-16T02:51:00.000+0000",
+        "description": "Renamed wiki pages keep their old title in the search index until the weekly rebuild, so staff land on redirect stubs. Reindex on rename.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "wiki"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Internal wiki search returns stale pages after rename",
+        "updated": "2026-06-17T06:51:00.000+0000"
+      },
+      "id": "ed9f038b-9ff4-5bd6-b39e-5fc8615e8ec4",
+      "key": "OPS-209",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-209"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-06-17T23:44:00.000+0000",
+        "description": "Service managers want first-response time next to resolution time on the desk dashboard, split by priority band.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "dashboard"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Service desk dashboard: add first-response-time widget",
+        "updated": "2026-06-21T23:44:00.000+0000"
+      },
+      "id": "36d984b1-ec4d-5dd0-b56a-78aaa172921e",
+      "key": "OPS-210",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-210"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Patel"
+        },
+        "created": "2026-06-20T07:37:00.000+0000",
+        "description": "The OCR step confuses 8 and 0 on low-contrast dot-matrix invoices from two suppliers, sending bad totals to review. Add a supplier-specific preprocessing profile.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "invoicing",
+          "ocr"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Taylor Brooks"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Invoice OCR misreads totals on dot-matrix supplier invoices",
+        "updated": "2026-06-21T08:37:00.000+0000"
+      },
+      "id": "0b8f2043-e783-56b6-a33a-7c8047829ef4",
+      "key": "OPS-211",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-211"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-22T04:30:00.000+0000",
+        "description": "Twelve ad-hoc cron entries across three hosts have no ownership or alerting. Move them to the shared scheduler with owners and failure alerts.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "scheduler",
+          "tech-debt"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Cameron Wells"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Consolidate cron jobs onto the shared scheduler",
+        "updated": "2026-06-29T06:30:00.000+0000"
+      },
+      "id": "251a9c2e-c764-5de9-95c3-01ffa16dc91c",
+      "key": "OPS-212",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-212"
+    }
+  ],
+  "total": 28
+}

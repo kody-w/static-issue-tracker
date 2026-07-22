@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Static Issue Tracker</title>
+<style>
+  body { margin: 0; background: #0f1117; color: #d6dae3; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 64px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; color: #f2f4f8; }
+  h2 { font-size: 1.15rem; margin: 40px 0 12px; color: #e6e9ef; }
+  .sub { color: #8b93a3; margin: 0 0 24px; }
+  a { color: #7aa7ff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  td, th { border-bottom: 1px solid #232838; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { color: #9aa3b5; font-weight: 600; }
+  code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  pre { background: #161a24; border: 1px solid #232838; border-radius: 8px; padding: 14px 16px; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; }
+  .note { background: #161a24; border: 1px solid #232838; border-left: 3px solid #7aa7ff; border-radius: 6px; padding: 12px 16px; font-size: 0.9rem; color: #aab2c2; }
+  footer { margin-top: 48px; color: #6b7385; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Static Issue Tracker</h1>
+  <p class="sub">Deterministic Jira-style REST fixtures for the fictional Aster Lane Office Systems tenant, served as plain JSON from GitHub Pages.</p>
+  <p class="note">Independently authored simulator serving Jira-style REST shapes. Not affiliated with, endorsed by, or claiming parity with Atlassian. All content is synthetic: domains use .example and every person is fictional.</p>
+
+  <h2>Collections</h2>
+  <table>
+    <tr><th>Path</th><th>What it is</th><th>Count</th></tr>
+    <tr><td><a href="rest/api/2/search.json">rest/api/2/search.json</a></td><td>Every issue across all projects</td><td>28 issues</td></tr>
+    <tr><td><a href="rest/api/2/project.json">rest/api/2/project.json</a></td><td>Project index</td><td>2 projects</td></tr>
+        <tr><td><a href="rest/api/2/search/ENG.json">rest/api/2/search/ENG.json</a></td><td>Summit Trail Product Engineering</td><td>16 issues</td></tr>
+        <tr><td><a href="rest/api/2/search/OPS.json">rest/api/2/search/OPS.json</a></td><td>Aster Lane Internal Tooling</td><td>12 issues</td></tr>
+    <tr><td><code>rest/api/2/issue/&lt;KEY&gt;.json</code></td><td>One file per issue, e.g. <a href="rest/api/2/issue/ENG-101.json">ENG-101.json</a></td><td>28 files</td></tr>
+  </table>
+
+  <h2>Read it</h2>
+  <pre>const response = await fetch("rest/api/2/search.json");
+const data = await response.json();
+console.log(data.total, data.issues[0].key, data.issues[0].fields.summary);</pre>
+
+  <h2>Write to it</h2>
+  <p>Open a GitHub issue titled <code>[ISSUE] ...</code> carrying a fenced <code>json</code> command with schema <code>issue-write/1.0</code> (create an issue, or transition a status). CI validates, rebuilds, tests, commits, and redeploys - the write becomes globally readable JSON in about a minute. See <a href="https://github.com/kody-w/static-issue-tracker/blob/main/API.md">API.md</a>.</p>
+
+  <footer>
+    <a href="https://github.com/kody-w/static-issue-tracker">GitHub repository</a> ·
+    <a href="https://kody-w.github.io/RAR/">RAR agent store</a> ·
+    Part of the Aster Lane synthetic world shared with <a href="https://kody-w.github.io/static-dynamics-365/">static-dynamics-365</a> and <a href="https://kody-w.github.io/static-itsm/">static-itsm</a>.
+  </footer>
+</main>
+</body>
+</html>

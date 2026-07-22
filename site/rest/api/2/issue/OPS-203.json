@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Riley Chen"
+    },
+    "created": "2026-06-03T22:40:00.000+0000",
+    "description": "The customer telemetry export intermittently drops high-severity fault frames when the buffer fills - a substation feeder fault for Prairie Wind Energy Cooperative surfaced late in service case CAS-260128. Make the export loss-less for fault-class events.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "telemetry",
+      "cross-ref-cas-260128"
+    ],
+    "priority": {
+      "name": "Highest"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Cameron Wells"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Telemetry export pipeline drops fault events under back-pressure",
+    "updated": "2026-06-08T01:40:00.000+0000"
+  },
+  "id": "98b11062-32a8-52be-8951-e3cee764f84b",
+  "key": "OPS-203",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-203"
+}

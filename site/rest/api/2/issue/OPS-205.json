@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Cameron Wells"
+    },
+    "created": "2026-06-08T03:26:00.000+0000",
+    "description": "The internal VPN certificate bundle expires in September. Rotate issuing and leaf certificates and verify every field laptop profile picks up the new chain.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "security",
+      "vpn"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Rotate internal VPN certificates before September expiry",
+    "updated": "2026-06-09T03:26:00.000+0000"
+  },
+  "id": "0b426403-802a-5fa0-8344-19ca9abf71ea",
+  "key": "OPS-205",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-205"
+}

@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Drew Morgan"
+    },
+    "created": "2026-06-06T06:33:00.000+0000",
+    "description": "Correlated sensor alerts are not grouped, so a single site-wide event pages on-call dozens of times. Add a correlation window keyed on site and fault class.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "alerting",
+      "on-call"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Riley Chen"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Alert deduplication floods on-call during storm events",
+    "updated": "2026-06-10T10:33:00.000+0000"
+  },
+  "id": "4755a795-6988-5666-b3af-fde74f9336d5",
+  "key": "OPS-204",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-204"
+}

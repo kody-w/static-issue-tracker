@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jordan Lee"
+    },
+    "created": "2026-05-07T07:32:00.000+0000",
+    "description": "Feedback synthesis shows Question-type case volume roughly doubles in the week after each release. Ship in-app release notes and a what-changed banner to cut repeat questions.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "feedback-theme",
+      "release-notes"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Question-type cases spike after each release",
+    "updated": "2026-05-11T11:32:00.000+0000"
+  },
+  "id": "bf7a69dd-4b68-5c3d-a5d8-011c6c5edb19",
+  "key": "ENG-105",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-105"
+}

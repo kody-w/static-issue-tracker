@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jordan Lee"
+    },
+    "created": "2026-05-01T05:53:00.000+0000",
+    "description": "Product feedback synthesis over recent service cases surfaces a recurring theme: the installation guide lists network configuration after device registration, so first-time installers register against the wrong network. Reorder the guide and add an in-product checklist.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "feedback-theme",
+      "docs"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Casey Rivera"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Setup guide step ordering confuses first-time installers",
+    "updated": "2026-05-02T06:53:00.000+0000"
+  },
+  "id": "3ed7b177-0371-5fbd-91e6-0ee4dcaf8055",
+  "key": "ENG-102",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-102"
+}

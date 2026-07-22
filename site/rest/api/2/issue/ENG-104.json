@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Sam Patel"
+    },
+    "created": "2026-05-04T23:39:00.000+0000",
+    "description": "Multiple accounts request a one-click export of their full service case history to CSV. Surfaced as a top Request-type theme in the quarterly feedback synthesis.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "feature-request",
+      "export"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Alex Kim"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Feature request: bulk export of service case history",
+    "updated": "2026-05-06T02:39:00.000+0000"
+  },
+  "id": "8f7e7b6c-6ffe-58dc-a955-072d3d4b4d19",
+  "key": "ENG-104",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-104"
+}

@@ -1,0 +1,398 @@
+{
+  "issues": [
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-05-31T04:54:00.000+0000",
+        "description": "During Lakeview University open enrollment the benefits portal session pool hit its cap and sign-ins failed (ITSM incident INC0010001). Raised the pool size and added autoscaling; monitoring through the next enrollment window.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "benefits-portal",
+          "cross-ref-inc0010001"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Benefits portal session pool exhausted during open enrollment",
+        "updated": "2026-06-10T05:54:00.000+0000"
+      },
+      "id": "e81df01c-4063-5213-bf20-e806caad5351",
+      "key": "OPS-201",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-201"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-06-02T01:47:00.000+0000",
+        "description": "Benefits portal password reset emails were delayed up to four hours because transactional mail shared a queue with the nightly digest batch (ITSM incident INC0010027). Split resets onto a priority queue.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "benefits-portal",
+          "cross-ref-inc0010027",
+          "email"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Password reset emails queue behind the nightly digest job",
+        "updated": "2026-06-09T03:47:00.000+0000"
+      },
+      "id": "0bfcec71-ee26-56a5-85b5-4a056d4e741d",
+      "key": "OPS-202",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-202"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-06-03T22:40:00.000+0000",
+        "description": "The customer telemetry export intermittently drops high-severity fault frames when the buffer fills - a substation feeder fault for Prairie Wind Energy Cooperative surfaced late in service case CAS-260128. Make the export loss-less for fault-class events.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "telemetry",
+          "cross-ref-cas-260128"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Cameron Wells"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Telemetry export pipeline drops fault events under back-pressure",
+        "updated": "2026-06-08T01:40:00.000+0000"
+      },
+      "id": "98b11062-32a8-52be-8951-e3cee764f84b",
+      "key": "OPS-203",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-203"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-06T06:33:00.000+0000",
+        "description": "Correlated sensor alerts are not grouped, so a single site-wide event pages on-call dozens of times. Add a correlation window keyed on site and fault class.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "alerting",
+          "on-call"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Riley Chen"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Alert deduplication floods on-call during storm events",
+        "updated": "2026-06-10T10:33:00.000+0000"
+      },
+      "id": "4755a795-6988-5666-b3af-fde74f9336d5",
+      "key": "OPS-204",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-204"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Cameron Wells"
+        },
+        "created": "2026-06-08T03:26:00.000+0000",
+        "description": "The internal VPN certificate bundle expires in September. Rotate issuing and leaf certificates and verify every field laptop profile picks up the new chain.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "security",
+          "vpn"
+        ],
+        "priority": {
+          "name": "High"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Rotate internal VPN certificates before September expiry",
+        "updated": "2026-06-09T03:26:00.000+0000"
+      },
+      "id": "0b426403-802a-5fa0-8344-19ca9abf71ea",
+      "key": "OPS-205",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-205"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Riley Chen"
+        },
+        "created": "2026-06-10T00:19:00.000+0000",
+        "description": "The verification job treats a connection timeout as skip instead of failure, so the asset database has not been verified for three weeks. Fail loudly and page the owner.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "backup",
+          "data-integrity"
+        ],
+        "priority": {
+          "name": "Highest"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Nightly backup verification job silently skips the asset database",
+        "updated": "2026-06-17T01:19:00.000+0000"
+      },
+      "id": "cee4c8ba-6394-5283-82ff-b961cf712541",
+      "key": "OPS-206",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-206"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-12T08:12:00.000+0000",
+        "description": "Move the runner fleet to the current base image and retire the pinned toolchain workarounds.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "ci"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Riley Chen"
+        },
+        "status": {
+          "name": "Done"
+        },
+        "summary": "Upgrade CI runners to the new base image",
+        "updated": "2026-06-22T10:12:00.000+0000"
+      },
+      "id": "a5ee588f-3bfd-535e-91fc-9ba7ddac3181",
+      "key": "OPS-207",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-207"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jamie Ortiz"
+        },
+        "created": "2026-06-14T05:58:00.000+0000",
+        "description": "When a device is replaced under warranty the sync job keeps both the retired and the replacement asset active, inflating fleet counts on the service dashboard.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "asset-sync"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Field asset sync job double-counts replaced devices",
+        "updated": "2026-06-18T08:58:00.000+0000"
+      },
+      "id": "690726aa-ea7b-5438-829b-c9a972f18c18",
+      "key": "OPS-208",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-208"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Casey Rivera"
+        },
+        "created": "2026-06-16T02:51:00.000+0000",
+        "description": "Renamed wiki pages keep their old title in the search index until the weekly rebuild, so staff land on redirect stubs. Reindex on rename.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "wiki"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Jordan Lee"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Internal wiki search returns stale pages after rename",
+        "updated": "2026-06-17T06:51:00.000+0000"
+      },
+      "id": "ed9f038b-9ff4-5bd6-b39e-5fc8615e8ec4",
+      "key": "OPS-209",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-209"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Jordan Lee"
+        },
+        "created": "2026-06-17T23:44:00.000+0000",
+        "description": "Service managers want first-response time next to resolution time on the desk dashboard, split by priority band.",
+        "issuetype": {
+          "name": "Story"
+        },
+        "labels": [
+          "dashboard"
+        ],
+        "priority": {
+          "name": "Medium"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Morgan Ellis"
+        },
+        "status": {
+          "name": "In Progress"
+        },
+        "summary": "Service desk dashboard: add first-response-time widget",
+        "updated": "2026-06-21T23:44:00.000+0000"
+      },
+      "id": "36d984b1-ec4d-5dd0-b56a-78aaa172921e",
+      "key": "OPS-210",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-210"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Sam Patel"
+        },
+        "created": "2026-06-20T07:37:00.000+0000",
+        "description": "The OCR step confuses 8 and 0 on low-contrast dot-matrix invoices from two suppliers, sending bad totals to review. Add a supplier-specific preprocessing profile.",
+        "issuetype": {
+          "name": "Bug"
+        },
+        "labels": [
+          "invoicing",
+          "ocr"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Taylor Brooks"
+        },
+        "status": {
+          "name": "To Do"
+        },
+        "summary": "Invoice OCR misreads totals on dot-matrix supplier invoices",
+        "updated": "2026-06-21T08:37:00.000+0000"
+      },
+      "id": "0b8f2043-e783-56b6-a33a-7c8047829ef4",
+      "key": "OPS-211",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-211"
+    },
+    {
+      "fields": {
+        "assignee": {
+          "displayName": "Drew Morgan"
+        },
+        "created": "2026-06-22T04:30:00.000+0000",
+        "description": "Twelve ad-hoc cron entries across three hosts have no ownership or alerting. Move them to the shared scheduler with owners and failure alerts.",
+        "issuetype": {
+          "name": "Task"
+        },
+        "labels": [
+          "scheduler",
+          "tech-debt"
+        ],
+        "priority": {
+          "name": "Low"
+        },
+        "project": {
+          "key": "OPS"
+        },
+        "reporter": {
+          "displayName": "Cameron Wells"
+        },
+        "status": {
+          "name": "In Review"
+        },
+        "summary": "Consolidate cron jobs onto the shared scheduler",
+        "updated": "2026-06-29T06:30:00.000+0000"
+      },
+      "id": "251a9c2e-c764-5de9-95c3-01ffa16dc91c",
+      "key": "OPS-212",
+      "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-212"
+    }
+  ],
+  "total": 12
+}

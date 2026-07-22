@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jordan Lee"
+    },
+    "created": "2026-05-21T08:36:00.000+0000",
+    "description": "Integrators hit undocumented rate limits and retry aggressively, making throttling worse. Publish the limits, the retry-after contract, and a backoff example.",
+    "issuetype": {
+      "name": "Task"
+    },
+    "labels": [
+      "docs",
+      "api"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Casey Rivera"
+    },
+    "status": {
+      "name": "In Review"
+    },
+    "summary": "Document public API rate limits and retry guidance",
+    "updated": "2026-05-28T09:36:00.000+0000"
+  },
+  "id": "8c66c93d-ffa8-5dc2-86cd-b338dada9068",
+  "key": "ENG-112",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-112"
+}

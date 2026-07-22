@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Casey Rivera"
+    },
+    "created": "2026-05-03T02:46:00.000+0000",
+    "description": "The feedback synthesizer groups a cluster of Request-type cases asking for proactive email updates while a ticket is open. Add an opt-in progress digest to the customer portal notification settings.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "feedback-theme",
+      "notifications"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Feedback theme: emailed progress updates on open tickets",
+    "updated": "2026-05-07T04:46:00.000+0000"
+  },
+  "id": "b423cb53-c087-5d72-b174-c21562c2338d",
+  "key": "ENG-103",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-103"
+}

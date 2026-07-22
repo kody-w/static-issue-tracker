@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Sam Patel"
+    },
+    "created": "2026-06-20T07:37:00.000+0000",
+    "description": "The OCR step confuses 8 and 0 on low-contrast dot-matrix invoices from two suppliers, sending bad totals to review. Add a supplier-specific preprocessing profile.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "invoicing",
+      "ocr"
+    ],
+    "priority": {
+      "name": "Low"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Taylor Brooks"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Invoice OCR misreads totals on dot-matrix supplier invoices",
+    "updated": "2026-06-21T08:37:00.000+0000"
+  },
+  "id": "0b8f2043-e783-56b6-a33a-7c8047829ef4",
+  "key": "OPS-211",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-211"
+}

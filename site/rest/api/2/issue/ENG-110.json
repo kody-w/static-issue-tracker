@@ -1,0 +1,33 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Sam Patel"
+    },
+    "created": "2026-05-17T03:50:00.000+0000",
+    "description": "Admins ask how close they are to their seat limit before renewal conversations. Show active seats against the licensed total with a 90-day trend.",
+    "issuetype": {
+      "name": "Story"
+    },
+    "labels": [
+      "licensing",
+      "dashboard"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "ENG"
+    },
+    "reporter": {
+      "displayName": "Alex Kim"
+    },
+    "status": {
+      "name": "To Do"
+    },
+    "summary": "Add license usage meter to the admin dashboard",
+    "updated": "2026-05-18T07:50:00.000+0000"
+  },
+  "id": "c94dc46c-b0fb-55af-bd0e-5cd394a1f275",
+  "key": "ENG-110",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/ENG-110"
+}

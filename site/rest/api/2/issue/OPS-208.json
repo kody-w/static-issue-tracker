@@ -1,0 +1,32 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jamie Ortiz"
+    },
+    "created": "2026-06-14T05:58:00.000+0000",
+    "description": "When a device is replaced under warranty the sync job keeps both the retired and the replacement asset active, inflating fleet counts on the service dashboard.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "asset-sync"
+    ],
+    "priority": {
+      "name": "Medium"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Jordan Lee"
+    },
+    "status": {
+      "name": "In Progress"
+    },
+    "summary": "Field asset sync job double-counts replaced devices",
+    "updated": "2026-06-18T08:58:00.000+0000"
+  },
+  "id": "690726aa-ea7b-5438-829b-c9a972f18c18",
+  "key": "OPS-208",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-208"
+}

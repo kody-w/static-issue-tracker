@@ -1,0 +1,34 @@
+{
+  "fields": {
+    "assignee": {
+      "displayName": "Jordan Lee"
+    },
+    "created": "2026-06-02T01:47:00.000+0000",
+    "description": "Benefits portal password reset emails were delayed up to four hours because transactional mail shared a queue with the nightly digest batch (ITSM incident INC0010027). Split resets onto a priority queue.",
+    "issuetype": {
+      "name": "Bug"
+    },
+    "labels": [
+      "benefits-portal",
+      "cross-ref-inc0010027",
+      "email"
+    ],
+    "priority": {
+      "name": "High"
+    },
+    "project": {
+      "key": "OPS"
+    },
+    "reporter": {
+      "displayName": "Morgan Ellis"
+    },
+    "status": {
+      "name": "In Review"
+    },
+    "summary": "Password reset emails queue behind the nightly digest job",
+    "updated": "2026-06-09T03:47:00.000+0000"
+  },
+  "id": "0bfcec71-ee26-56a5-85b5-4a056d4e741d",
+  "key": "OPS-202",
+  "self": "https://issues.asterlane.example/rest/api/2/issue/OPS-202"
+}

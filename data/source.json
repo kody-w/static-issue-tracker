@@ -1,0 +1,54 @@
+{
+  "epoch": "2026-07-14T09:00:00.000Z",
+  "namespace": "38f4866d-a453-4658-aa48-bd5e5e5deb70",
+  "tenant": {
+    "name": "Aster Lane Office Systems",
+    "baseUrl": "https://issues.asterlane.example"
+  },
+  "users": [
+    ["Casey Rivera", "Support Specialist"],
+    ["Morgan Ellis", "Customer Service Manager"],
+    ["Taylor Brooks", "Sales Manager"],
+    ["Riley Chen", "Field Service Technician"],
+    ["Sam Patel", "Sales Representative"],
+    ["Cameron Wells", "Field Service Technician"],
+    ["Jordan Lee", "Customer Service Representative"],
+    ["Jamie Ortiz", "Field Service Technician"],
+    ["Alex Kim", "Account Executive"],
+    ["Drew Morgan", "Field Service Technician"]
+  ],
+  "projects": [
+    ["ENG", "Summit Trail Product Engineering", "Product engineering backlog for Summit Trail Software - licensing, onboarding, and customer feedback follow-ups.", 8, 101],
+    ["OPS", "Aster Lane Internal Tooling", "Internal tooling and platform work for Aster Lane Office Systems - service portals, telemetry pipelines, and back-office jobs.", 1, 201]
+  ],
+  "issues": [
+    [0, "License renewal flow cannot generate a quote before expiration", "Summit Trail Software asked for a renewal quote ahead of expiration (service case CAS-260134 in the Aster Lane service desk), but the licensing service rejects quote generation while the current term is still active. Renewal quotes must be allowed during the final 90 days of a term.", 0, 0, 1, 8, 2, ["licensing", "cross-ref-cas-260134"]],
+    [0, "Setup guide step ordering confuses first-time installers", "Product feedback synthesis over recent service cases surfaces a recurring theme: the installation guide lists network configuration after device registration, so first-time installers register against the wrong network. Reorder the guide and add an in-product checklist.", 2, 2, 0, 6, 0, ["feedback-theme", "docs"]],
+    [0, "Feedback theme: emailed progress updates on open tickets", "The feedback synthesizer groups a cluster of Request-type cases asking for proactive email updates while a ticket is open. Add an opt-in progress digest to the customer portal notification settings.", 2, 2, 1, 0, 1, ["feedback-theme", "notifications"]],
+    [0, "Feature request: bulk export of service case history", "Multiple accounts request a one-click export of their full service case history to CSV. Surfaced as a top Request-type theme in the quarterly feedback synthesis.", 2, 1, 0, 4, 8, ["feature-request", "export"]],
+    [0, "Question-type cases spike after each release", "Feedback synthesis shows Question-type case volume roughly doubles in the week after each release. Ship in-app release notes and a what-changed banner to cut repeat questions.", 1, 2, 1, 6, 1, ["feedback-theme", "release-notes"]],
+    [0, "First-run setup wizard stalls when single sign-on is enforced", "New tenants with SSO enforced never reach step 3 of the first-run wizard: the embedded auth frame is blocked and the wizard shows a permanent spinner. Detect the blocked frame and fall back to a full-page redirect.", 0, 0, 2, 3, 6, ["onboarding", "sso"]],
+    [0, "Trial workspace data does not carry over at conversion", "When a trial converts to a paid plan, sample projects created during the trial are archived instead of migrated, and admins re-enter configuration by hand. Onboarding friction flagged by three accounts this quarter.", 0, 1, 1, 5, 4, ["onboarding", "conversion"]],
+    [0, "Contractor onboarding checklist blocked on background-check integration", "The onboarding checklist cannot complete while the background-check step is pending (service case CAS-260135). Allow the remaining steps to proceed in parallel and mark the checklist blocked-partial instead of frozen.", 1, 1, 0, 7, 2, ["onboarding", "cross-ref-cas-260135"]],
+    [0, "Renewal reminder emails omit the account executive contact", "Renewal reminders render a blank signature block when the account has no default owner, so customers do not know whom to contact about their renewal. Related to the renewal-quote work in this epic.", 0, 2, 3, 8, 2, ["licensing", "email"]],
+    [0, "Add license usage meter to the admin dashboard", "Admins ask how close they are to their seat limit before renewal conversations. Show active seats against the licensed total with a 90-day trend.", 2, 2, 0, 4, 8, ["licensing", "dashboard"]],
+    [0, "Flaky end-to-end test: quote approval spec times out on slow runners", "The quote approval end-to-end spec waits on a fixed 5-second timeout and fails intermittently on loaded runners. Replace the sleep with an explicit readiness poll.", 0, 3, 3, 3, 6, ["ci", "flaky-test"]],
+    [0, "Document public API rate limits and retry guidance", "Integrators hit undocumented rate limits and retry aggressively, making throttling worse. Publish the limits, the retry-after contract, and a backoff example.", 1, 2, 2, 6, 0, ["docs", "api"]],
+    [0, "Feedback theme: dark mode requested for the customer portal", "A steady stream of low-severity Request-type cases asks for a dark theme in the customer portal. Batching under the portal refresh epic.", 2, 3, 0, 0, 4, ["feedback-theme", "ui"]],
+    [0, "Upgrade path from legacy agent 1.x skips configuration migration", "Upgrading from the 1.x on-premise agent to the current release leaves proxy and certificate settings behind, so upgraded agents cannot reach the service until reconfigured by hand.", 0, 1, 1, 5, 1, ["upgrade"]],
+    [0, "In-product guide for connecting networked print devices", "Customers pairing the product with managed office print fleets follow an outdated help article and stall at device discovery. Ship an in-product connection guide with live discovery status.", 2, 2, 0, 7, 8, ["docs", "integrations"]],
+    [0, "Wire NPS import into the feedback synthesizer sentiment seam", "The feedback pipeline leaves sentiment as an enrichment seam. Import quarterly NPS exports so synthesized themes carry a sentiment score alongside volume.", 1, 3, 0, 4, 1, ["feedback-theme", "analytics"]],
+    [1, "Benefits portal session pool exhausted during open enrollment", "During Lakeview University open enrollment the benefits portal session pool hit its cap and sign-ins failed (ITSM incident INC0010001). Raised the pool size and added autoscaling; monitoring through the next enrollment window.", 0, 0, 3, 0, 1, ["benefits-portal", "cross-ref-inc0010001"]],
+    [1, "Password reset emails queue behind the nightly digest job", "Benefits portal password reset emails were delayed up to four hours because transactional mail shared a queue with the nightly digest batch (ITSM incident INC0010027). Split resets onto a priority queue.", 0, 1, 2, 6, 1, ["benefits-portal", "cross-ref-inc0010027", "email"]],
+    [1, "Telemetry export pipeline drops fault events under back-pressure", "The customer telemetry export intermittently drops high-severity fault frames when the buffer fills - a substation feeder fault for Prairie Wind Energy Cooperative surfaced late in service case CAS-260128. Make the export loss-less for fault-class events.", 0, 0, 1, 3, 5, ["telemetry", "cross-ref-cas-260128"]],
+    [1, "Alert deduplication floods on-call during storm events", "Correlated sensor alerts are not grouped, so a single site-wide event pages on-call dozens of times. Add a correlation window keyed on site and fault class.", 0, 1, 1, 9, 3, ["alerting", "on-call"]],
+    [1, "Rotate internal VPN certificates before September expiry", "The internal VPN certificate bundle expires in September. Rotate issuing and leaf certificates and verify every field laptop profile picks up the new chain.", 1, 1, 0, 5, 1, ["security", "vpn"]],
+    [1, "Nightly backup verification job silently skips the asset database", "The verification job treats a connection timeout as skip instead of failure, so the asset database has not been verified for three weeks. Fail loudly and page the owner.", 0, 0, 2, 3, 1, ["backup", "data-integrity"]],
+    [1, "Upgrade CI runners to the new base image", "Move the runner fleet to the current base image and retire the pinned toolchain workarounds.", 1, 2, 3, 9, 3, ["ci"]],
+    [1, "Field asset sync job double-counts replaced devices", "When a device is replaced under warranty the sync job keeps both the retired and the replacement asset active, inflating fleet counts on the service dashboard.", 0, 2, 1, 7, 6, ["asset-sync"]],
+    [1, "Internal wiki search returns stale pages after rename", "Renamed wiki pages keep their old title in the search index until the weekly rebuild, so staff land on redirect stubs. Reindex on rename.", 0, 3, 0, 0, 6, ["wiki"]],
+    [1, "Service desk dashboard: add first-response-time widget", "Service managers want first-response time next to resolution time on the desk dashboard, split by priority band.", 2, 2, 1, 6, 1, ["dashboard"]],
+    [1, "Invoice OCR misreads totals on dot-matrix supplier invoices", "The OCR step confuses 8 and 0 on low-contrast dot-matrix invoices from two suppliers, sending bad totals to review. Add a supplier-specific preprocessing profile.", 0, 3, 0, 4, 2, ["invoicing", "ocr"]],
+    [1, "Consolidate cron jobs onto the shared scheduler", "Twelve ad-hoc cron entries across three hosts have no ownership or alerting. Move them to the shared scheduler with owners and failure alerts.", 1, 3, 2, 9, 5, ["scheduler", "tech-debt"]]
+  ]
+}
